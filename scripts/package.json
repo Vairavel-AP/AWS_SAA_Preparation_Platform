@@ -1,0 +1,13 @@
+{
+  "name": "aws-prep-scripts",
+  "version": "1.0.0",
+  "description": "Data import scripts for AWS Prep Platform",
+  "scripts": {
+    "parse": "node parse-questions.js",
+    "setup": "npm install && node parse-questions.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mongoose": "^8.4.0"
+  }
+}
